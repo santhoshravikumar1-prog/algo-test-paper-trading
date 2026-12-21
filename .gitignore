@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/paper.json
+data/*.tmp
+.venv/
+venv/
+.env
